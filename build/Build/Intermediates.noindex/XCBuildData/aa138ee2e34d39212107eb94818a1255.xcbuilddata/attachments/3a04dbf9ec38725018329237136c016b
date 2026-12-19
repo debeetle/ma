@@ -1,0 +1,49 @@
+{
+  "" : {
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ma-primary.dia",
+    "emit-module-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ma-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ma-primary-emit-module.dia",
+    "pch" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ma-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ma-primary.swiftdeps"
+  },
+  "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/chaoyi/garden/ime/ime/ma/ContentView.swift" : {
+    "const-values" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/chaoyi/garden/ime/ime/ma/PracticeView.swift" : {
+    "const-values" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.swiftconstvalues",
+    "dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.d",
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.dia",
+    "index-unit-output-path" : "/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.o",
+    "llvm-bc" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.bc",
+    "object" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.o",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView.swiftdeps",
+    "swiftmodule" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/PracticeView~partial.swiftmodule"
+  },
+  "/Users/chaoyi/garden/ime/ime/ma/maApp.swift" : {
+    "const-values" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.swiftconstvalues",
+    "dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.d",
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.dia",
+    "index-unit-output-path" : "/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.o",
+    "llvm-bc" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.bc",
+    "object" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.o",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp.swiftdeps",
+    "swiftmodule" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/ma.build/Objects-normal/arm64/maApp~partial.swiftmodule"
+  }
+}

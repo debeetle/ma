@@ -1,0 +1,28 @@
+# 虎码官方字根图（tiger-code.com 首页的《虎码字根图》，2026-12-18 抄录）
+# 每行一个键：键名 ⇥ 字根[小码]（空格分隔）。没有小码的字根只打主码；带小码的先打主码再打这个小码
+q	目 田t 牛n 耂l 耳e 食s 井j 齐q 臣c
+w	宀g 罒b 彳c 象x 乍a 兔t 页y 龟g 魚v 五u
+e	木m 彡s 厂t 也y 欠q 见j 穴x 干g
+r	又y 竹u 口k 巾j 発s 七q 皮p 了l 非f 之i 瓦w
+t	ノp 阝e 衣i 斤j 疋s 用y 弗f 三s 革g 龙l 雨v
+y	小x 车c 爪a 四s 至i 酉y 曲q 瓜g 卜b
+u	手 白b 辶c 廴y 工g 隹i
+i	丶d 立l 糸s 幺y 乡x 艮g 舟o 子v 册c 山j
+o	日 曰r 贝b 几j 矢s 自i 川c 尢y
+p	刀d 镸c 米m 戈g 弋i 儿e 行x 走z 足u 臼j 鼠s 黑h
+a	乙i 丰f 耒l 未w 门m 鬼g 丁d 广b 六l 舌s 缶f 皿m 片p
+s	言y 力l 止i 中c 各g 尚s 甲j
+d	口k 龟m 里l 由y 无u 民m
+f	一i 示s 且q 亡w 辰c 骨g 尚b
+g	土t 士s 丨s 高g 羊y 歹d 勾j 韦w
+h	八b 心x 子i 攵p 夂i 夫f 谷g 壹u
+j	人r 入u 仑l 豕s 斗d 厶i
+k	水s 厶s 寸c 九j 目i 亥h 母m 毋u
+l	艹c 卅s 甘n 夕x 卌x 方f 生s 千q 而e 牙y 齿c
+z	金 钅j 阝j 一t 可k 甘g 羽v 习x 身s 虎h 豆d 麻m
+x	禾h 夕d 厂c 广g 鹿l 鸟n 乌u 束s 音y
+c	火h 业y 尸s 虫c 古g 不b 及j 支i 飞f
+v	匕b 月y 酉x 文w 乃n 山s 牛k 毛m 气q 己i 已j 巳s 肉r
+b	女n 义i 彐j 弓g 聿v 云y 卩k 氏s 面m 卵m 卵l
+n	十s 马m 王w 勹k 匚k 戊u 辛x 甫f 黄h 高g
+m	大d 犬q 豕i 冂k 二e 两l 石s 户h 巴b 光g

@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>13</integer>
+	<key>logs</key>
+	<dict>
+		<key>E69CDDDD-A466-4B15-AAD1-283BAF482FA7</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>E69CDDDD-A466-4B15-AAD1-283BAF482FA7.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>ma project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>ma</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project ma with scheme ma</string>
+			<key>timeStartedRecording</key>
+			<real>819293013.19185102</real>
+			<key>timeStoppedRecording</key>
+			<real>819293015.78736901</real>
+			<key>title</key>
+			<string>Building project ma with scheme ma</string>
+			<key>uniqueIdentifier</key>
+			<string>E69CDDDD-A466-4B15-AAD1-283BAF482FA7</string>
+		</dict>
+		<key>EE5D313E-9463-405C-9361-5A875ED7D7D0</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>EE5D313E-9463-405C-9361-5A875ED7D7D0.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>ma project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>ma</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project ma with scheme ma</string>
+			<key>timeStartedRecording</key>
+			<real>819293679.42183304</real>
+			<key>timeStoppedRecording</key>
+			<real>819293684.03118098</real>
+			<key>title</key>
+			<string>Building project ma with scheme ma</string>
+			<key>uniqueIdentifier</key>
+			<string>EE5D313E-9463-405C-9361-5A875ED7D7D0</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'ma' in project 'ma'
+➜ Explicit dependency on target 'stroke' in project 'ma'
+Target 'stroke' in project 'ma' (no dependencies)

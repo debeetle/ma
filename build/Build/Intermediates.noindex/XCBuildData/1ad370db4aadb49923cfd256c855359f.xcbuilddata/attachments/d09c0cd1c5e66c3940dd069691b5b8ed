@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/stroke-primary.dia",
+    "emit-module-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/stroke-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/stroke-primary-emit-module.dia",
+    "pch" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/stroke-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/stroke-primary.swiftdeps"
+  },
+  "/Users/chaoyi/garden/ime/ime/stroke/KeyboardViewController.swift" : {
+    "const-values" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.swiftconstvalues",
+    "dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.d",
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.dia",
+    "index-unit-output-path" : "/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.o",
+    "llvm-bc" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.bc",
+    "object" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.o",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController.swiftdeps",
+    "swiftmodule" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/KeyboardViewController~partial.swiftmodule"
+  },
+  "/Users/chaoyi/garden/ime/ime/stroke/coach/Coach.swift" : {
+    "const-values" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.swiftconstvalues",
+    "dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.d",
+    "diagnostics" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.dia",
+    "index-unit-output-path" : "/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.o",
+    "llvm-bc" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.bc",
+    "object" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.o",
+    "swift-dependencies" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach.swiftdeps",
+    "swiftmodule" : "/Users/chaoyi/garden/ime/build/Build/Intermediates.noindex/ma.build/Debug-iphonesimulator/stroke.build/Objects-normal/arm64/Coach~partial.swiftmodule"
+  }
+}
